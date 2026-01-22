@@ -1,0 +1,20 @@
+{
+  "components": {
+    "controlled-input": {
+      "files": [
+        {
+          "source": "templates/components/form/controlled-input.tsx",
+          "target": "src/components/form/controlled-input.tsx"
+        }
+      ]
+    },
+    "controlled-textarea": {
+      "files": [
+        {
+          "source": "templates/components/form/controlled-textarea.tsx",
+          "target": "src/components/form/controlled-textarea.tsx"
+        }
+      ]
+    }
+  }
+}
