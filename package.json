@@ -13,6 +13,11 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "tsup bin/cli.ts --format cjs --out-dir dist"
   },
+  "files": [
+    "dist",
+    "templates",
+    "registry.json"
+  ],
   "keywords": [],
   "author": "",
   "license": "ISC",
