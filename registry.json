@@ -1,18 +1,18 @@
 {
   "components": {
-    "controlled-input": {
+    "controlled-input-field": {
       "files": [
         {
-          "source": "templates/components/form/controlled-input.tsx",
-          "target": "src/components/form/controlled-input.tsx"
+          "source": "templates/components/form/controlled-input-field.tsx",
+          "target": "src/components/form/controlled-input-field.tsx"
         }
       ]
     },
-    "controlled-textarea": {
+    "controlled-textarea-field": {
       "files": [
         {
           "source": "templates/components/form/controlled-textarea.tsx",
-          "target": "src/components/form/controlled-textarea.tsx"
+          "target": "src/components/form/controlled-textarea-field.tsx"
         }
       ]
     }
