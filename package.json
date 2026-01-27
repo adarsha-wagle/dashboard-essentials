@@ -23,11 +23,18 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "@radix-ui/react-slot": "^1.2.4",
+    "class-variance-authority": "^0.7.1",
     "commander": "^14.0.2",
-    "fs-extra": "^11.3.3"
+    "fs-extra": "^11.3.3",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
   },
   "devDependencies": {
     "@types/node": "^25.0.10",
+    "@types/react": "^19.2.9",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.4.0",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3"
   }

@@ -6,15 +6,23 @@
           "source": "templates/components/form/controlled-input-field.tsx",
           "target": "src/components/form/controlled-input-field.tsx"
         }
-      ]
+      ],
+      "packages": {
+        "dependencies": ["react-hook-form", "lucide-react"],
+        "devDependencies": []
+      }
     },
     "controlled-textarea-field": {
       "files": [
         {
-          "source": "templates/components/form/controlled-textarea.tsx",
+          "source": "templates/components/form/controlled-textarea-field.tsx",
           "target": "src/components/form/controlled-textarea-field.tsx"
         }
-      ]
+      ],
+      "packages": {
+        "dependencies": ["react-hook-form"],
+        "devDependencies": []
+      }
     }
   }
 }
