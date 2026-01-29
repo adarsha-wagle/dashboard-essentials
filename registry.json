@@ -1,14 +1,309 @@
 {
   "components": {
+    "controlled-checkbox": {
+      "files": [
+        {
+          "source": "templates/components/form/controlled-checkbox.tsx",
+          "target": "src/components/form/controlled-checkbox.tsx"
+        },
+        {
+          "source": "templates/components/ui/form.tsx",
+          "target": "src/components/ui/form.tsx"
+        },
+        {
+          "source": "templates/components/ui/checkbox.tsx",
+          "target": "src/components/ui/checkbox.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": [
+          "react-hook-form",
+          "@radix-ui/react-checkbox",
+          "lucide-react"
+        ],
+        "devDependencies": []
+      }
+    },
+    "controlled-date-picker": {
+      "files": [
+        {
+          "source": "templates/components/form/controlled-date-picker.tsx",
+          "target": "src/components/form/controlled-date-picker.tsx"
+        },
+        {
+          "source": "templates/components/ui/form.tsx",
+          "target": "src/components/ui/form.tsx"
+        },
+        {
+          "source": "templates/components/ui/button.tsx",
+          "target": "src/components/ui/button.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": ["react-hook-form", "date-fns", "lucide-react"],
+        "devDependencies": []
+      }
+    },
+    "controlled-date-range-picker": {
+      "files": [
+        {
+          "source": "templates/components/form/controlled-date-range-picker.tsx",
+          "target": "src/components/form/controlled-date-range-picker.tsx"
+        },
+        {
+          "source": "templates/components/ui/form.tsx",
+          "target": "src/components/ui/form.tsx"
+        },
+        {
+          "source": "templates/components/ui/button.tsx",
+          "target": "src/components/ui/button.tsx"
+        },
+        {
+          "source": "templates/components/ui/popover.tsx",
+          "target": "src/components/ui/popover.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": ["react-hook-form", "date-fns", "lucide-react"],
+        "devDependencies": []
+      }
+    },
+    "controlled-dual-slider": {
+      "files": [
+        {
+          "source": "templates/components/form/controlled-dual-slider.tsx",
+          "target": "src/components/form/controlled-dual-slider.tsx"
+        },
+        {
+          "source": "templates/components/ui/form.tsx",
+          "target": "src/components/ui/form.tsx"
+        },
+        {
+          "source": "templates/components/ui/dual-slider.tsx",
+          "target": "src/components/ui/dual-slider.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": ["react-hook-form", "@radix-ui/react-slider"],
+        "devDependencies": []
+      }
+    },
+    "controlled-fileupload": {
+      "files": [
+        {
+          "source": "templates/components/form/controlled-fileupload.tsx",
+          "target": "src/components/form/controlled-fileupload.tsx"
+        },
+        {
+          "source": "templates/components/ui/form.tsx",
+          "target": "src/components/ui/form.tsx"
+        },
+
+        {
+          "source": "templates/components/ui/input.tsx",
+          "target": "src/components/ui/input.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": ["react-hook-form", "lucide-react"],
+        "devDependencies": []
+      }
+    },
     "controlled-input-field": {
       "files": [
         {
           "source": "templates/components/form/controlled-input-field.tsx",
           "target": "src/components/form/controlled-input-field.tsx"
+        },
+        {
+          "source": "templates/components/ui/form.tsx",
+          "target": "src/components/ui/form.tsx"
+        },
+
+        {
+          "source": "templates/components/ui/input.tsx",
+          "target": "src/components/ui/input.tsx"
         }
       ],
       "packages": {
         "dependencies": ["react-hook-form", "lucide-react"],
+        "devDependencies": []
+      }
+    },
+    "controlled-multiselect-field": {
+      "files": [
+        {
+          "source": "templates/components/form/controlled-multiselect-field.tsx",
+          "target": "src/components/form/controlled-multiselect-field.tsx"
+        },
+        {
+          "source": "templates/components/ui/form.tsx",
+          "target": "src/components/ui/form.tsx"
+        },
+
+        {
+          "source": "templates/components/ui/multiselect.tsx",
+          "target": "src/components/ui/multiselect.tsx"
+        },
+        {
+          "source": "templates/components/ui/popover.tsx",
+          "target": "src/components/ui/popover.tsx"
+        },
+        {
+          "source": "templates/components/ui/separator.tsx",
+          "target": "src/components/ui/separator.tsx"
+        },
+        {
+          "source": "templates/components/ui/badge.tsx",
+          "target": "src/components/ui/badge.tsx"
+        },
+        {
+          "source": "templates/components/ui/command.tsx",
+          "target": "src/components/ui/command.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": [
+          "react-hook-form",
+          "lucide-react",
+          "class-variance-authority",
+          "@radix-ui/react-slot"
+        ],
+        "devDependencies": []
+      }
+    },
+    "controlled-radio": {
+      "files": [
+        {
+          "source": "templates/components/form/controlled-radio.tsx",
+          "target": "src/components/form/controlled-radio.tsx"
+        },
+        {
+          "source": "templates/components/ui/form.tsx",
+          "target": "src/components/ui/form.tsx"
+        },
+        {
+          "source": "templates/components/ui/radio-group.tsx",
+          "target": "src/components/ui/radio-group.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": [
+          "react-hook-form",
+          "lucide-react",
+          "@radix-ui/react-radio-group"
+        ],
+        "devDependencies": []
+      }
+    },
+    "controlled-select-field": {
+      "files": [
+        {
+          "source": "templates/components/form/controlled-select-field.tsx",
+          "target": "src/components/form/controlled-select-field.tsx"
+        },
+        {
+          "source": "templates/components/ui/form.tsx",
+          "target": "src/components/ui/form.tsx"
+        },
+        {
+          "source": "templates/components/ui/select.tsx",
+          "target": "src/components/ui/select.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": [
+          "react-hook-form",
+          "lucide-react",
+          "@radix-ui/react-slot"
+        ],
+        "devDependencies": []
+      }
+    },
+    "controlled-server-auto-complete": {
+      "files": [
+        {
+          "source": "templates/components/form/controlled-server-auto-complete.tsx",
+          "target": "src/components/form/controlled-server-auto-complete.tsx"
+        },
+        {
+          "source": "templates/components/ui/form.tsx",
+          "target": "src/components/ui/form.tsx"
+        },
+
+        {
+          "source": "templates/components/ui/input-group.tsx",
+          "target": "src/components/ui/input-group.tsx"
+        },
+        {
+          "source": "templates/components/ui/button.tsx",
+          "target": "src/components/ui/button.tsx"
+        },
+        {
+          "source": "templates/hooks/use-debounce.ts",
+          "target": "src/hooks/use-debounce.ts"
+        }
+      ],
+      "packages": {
+        "dependencies": ["react-hook-form", "lucide-react", "downshift"],
+        "devDependencies": []
+      }
+    },
+    "controlled-slider": {
+      "files": [
+        {
+          "source": "templates/components/form/controlled-slider.tsx",
+          "target": "src/components/form/controlled-slider.tsx"
+        },
+        {
+          "source": "templates/components/ui/form.tsx",
+          "target": "src/components/ui/form.tsx"
+        },
+
+        {
+          "source": "templates/components/ui/button.tsx",
+          "target": "src/components/ui/button.tsx"
+        },
+        {
+          "source": "templates/components/ui/slider.tsx",
+          "target": "src/components/ui/slider.tsx"
+        },
+        {
+          "source": "templates/components/ui/tooltip.tsx",
+          "target": "src/components/ui/tooltip.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": ["react-hook-form", "lucide-react"],
+
+        "devDependencies": []
+      }
+    },
+    "controlled-text-editor": {
+      "files": [
+        {
+          "source": "templates/components/form/controlled-text-editor.tsx",
+          "target": "src/components/form/controlled-text-editor.tsx"
+        },
+        {
+          "source": "templates/components/text-editor/text-editor.tsx",
+          "target": "src/components/text-editor/text-editor.tsx"
+        },
+        {
+          "source": "templates/components/text-editor/extension.tsx",
+          "target": "src/components/text-editor/extension.tsx"
+        },
+        {
+          "source": "templates/components/text-editor/toolbar.tsx",
+          "target": "src/components/text-editor/toolbar.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": [
+          "react-hook-form",
+          "reactjs-tiptap-editor",
+          "@tiptap/react"
+        ],
         "devDependencies": []
       }
     },
@@ -17,10 +312,231 @@
         {
           "source": "templates/components/form/controlled-textarea-field.tsx",
           "target": "src/components/form/controlled-textarea-field.tsx"
+        },
+        {
+          "source": "templates/components/ui/input-group.tsx",
+          "target": "src/components/ui/input-group.tsx"
+        },
+        {
+          "source": "templates/components/ui/input.tsx",
+          "target": "src/components/ui/input.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": ["react-hook-form", "lucide-react"],
+
+        "devDependencies": []
+      }
+    },
+    "data-table": {
+      "files": [
+        {
+          "source": "templates/components/data-table/data-table-column-header.tsx",
+          "target": "src/components/data-table/data-table-column-header.tsx"
+        },
+        {
+          "source": "templates/components/data-table/data-table-pagination.tsx",
+          "target": "src/components/data-table/data-table-pagination.tsx"
+        },
+        {
+          "source": "templates/components/data-table/data-table-view-options.tsx",
+          "target": "src/components/data-table/data-table-view-options.tsx"
+        },
+        {
+          "source": "templates/components/data-table/data-table.tsx",
+          "target": "src/components/data-table/data-table.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": ["@tanstack/react-table"],
+        "devDependencies": []
+      }
+    },
+    "text-editor": {
+      "files": [
+        {
+          "source": "templates/components/text-editor/text-editor.tsx",
+          "target": "src/components/text-editor/text-editor.tsx"
+        },
+        {
+          "source": "templates/components/text-editor/extension.tsx",
+          "target": "src/components/text-editor/extension.tsx"
+        },
+        {
+          "source": "templates/components/text-editor/toolbar.tsx",
+          "target": "src/components/text-editor/toolbar.tsx"
         }
       ],
       "packages": {
         "dependencies": ["react-hook-form"],
+        "devDependencies": []
+      }
+    },
+    "custom-area-chart": {
+      "files": [
+        {
+          "source": "templates/components/charts/chart-type.ts",
+          "target": "src/components/charts/chart-type.tsx"
+        },
+        {
+          "source": "templates/components/charts/chart-utils.ts",
+          "target": "src/components/charts/chart-utils.tsx"
+        },
+        {
+          "source": "templates/components/ui/chart.tsx",
+          "target": "src/components/ui/chart.tsx"
+        },
+        {
+          "source": "templates/components/charts/custom-area-chart.tsx",
+          "target": "src/components/charts/custom-area-chart.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": ["recharts"],
+        "devDependencies": []
+      }
+    },
+    "custom-bar-chart": {
+      "files": [
+        {
+          "source": "templates/components/charts/chart-type.ts",
+          "target": "src/components/charts/chart-type.tsx"
+        },
+        {
+          "source": "templates/components/charts/chart-utils.ts",
+          "target": "src/components/charts/chart-utils.tsx"
+        },
+        {
+          "source": "templates/components/ui/chart.tsx",
+          "target": "src/components/ui/chart.tsx"
+        },
+        {
+          "source": "templates/components/charts/custom-bar-chart.tsx",
+          "target": "src/components/charts/custom-bar-chart.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": ["recharts"],
+        "devDependencies": []
+      }
+    },
+    "custom-composed-chart": {
+      "files": [
+        {
+          "source": "templates/components/charts/chart-type.ts",
+          "target": "src/components/charts/chart-type.tsx"
+        },
+        {
+          "source": "templates/components/charts/chart-utils.ts",
+          "target": "src/components/charts/chart-utils.tsx"
+        },
+        {
+          "source": "templates/components/ui/chart.ts",
+          "target": "src/components/ui/chart.tsx"
+        },
+        {
+          "source": "templates/components/charts/custom-composed-chart.tsx",
+          "target": "src/components/charts/custom-composed-chart.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": ["recharts"],
+        "devDependencies": []
+      }
+    },
+    "custom-line-chart": {
+      "files": [
+        {
+          "source": "templates/components/charts/chart-type.ts",
+          "target": "src/components/charts/chart-type.tsx"
+        },
+        {
+          "source": "templates/components/charts/chart-utils.ts",
+          "target": "src/components/charts/chart-utils.tsx"
+        },
+        {
+          "source": "templates/components/ui/chart.ts",
+          "target": "src/components/ui/chart.tsx"
+        },
+        {
+          "source": "templates/components/charts/custom-line-chart.tsx",
+          "target": "src/components/charts/custom-line-chart.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": ["recharts"],
+        "devDependencies": []
+      }
+    },
+    "custom-pie-chart": {
+      "files": [
+        {
+          "source": "templates/components/charts/chart-type.ts",
+          "target": "src/components/charts/chart-type.tsx"
+        },
+        {
+          "source": "templates/components/charts/chart-utils.ts",
+          "target": "src/components/charts/chart-utils.tsx"
+        },
+        {
+          "source": "templates/components/ui/chart.ts",
+          "target": "src/components/ui/chart.tsx"
+        },
+        {
+          "source": "templates/components/charts/custom-pie-chart.tsx",
+          "target": "src/components/charts/custom-pie-chart.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": ["recharts"],
+        "devDependencies": []
+      }
+    },
+    "custom-radar-chart": {
+      "files": [
+        {
+          "source": "templates/components/charts/chart-type.ts",
+          "target": "src/components/charts/chart-type.tsx"
+        },
+        {
+          "source": "templates/components/charts/chart-utils.ts",
+          "target": "src/components/charts/chart-utils.tsx"
+        },
+        {
+          "source": "templates/components/ui/chart.ts",
+          "target": "src/components/ui/chart.tsx"
+        },
+        {
+          "source": "templates/components/charts/custom-radar-chart.tsx",
+          "target": "src/components/charts/custom-radar-chart.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": ["recharts"],
+        "devDependencies": []
+      }
+    },
+    "custom-scatter-chart": {
+      "files": [
+        {
+          "source": "templates/components/charts/chart-type.ts",
+          "target": "src/components/charts/chart-type.tsx"
+        },
+        {
+          "source": "templates/components/charts/chart-utils.ts",
+          "target": "src/components/charts/chart-utils.tsx"
+        },
+        {
+          "source": "templates/components/ui/chart.ts",
+          "target": "src/components/ui/chart.tsx"
+        },
+        {
+          "source": "templates/components/charts/custom-scatter-chart.tsx",
+          "target": "src/components/charts/custom-scatter-chart.tsx"
+        }
+      ],
+      "packages": {
+        "dependencies": ["recharts"],
         "devDependencies": []
       }
     }
